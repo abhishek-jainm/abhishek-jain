@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>अभिषेक जैन – वैवाहिक परिचय</title>
+<title>अभिषेक जैन – परिचय</title>
 <meta name="description" content="अभिषेक जैन · सीनियर सॉफ्टवेयर इंजीनियर (IT), बैंगलोर · दिगम्बर जैन, गोयल गोत्र · जबलपुर">
 
 <!-- WhatsApp पर लिंक भेजने पर दिखने वाला प्रीव्यू -->
 <!-- नीचे दोनों जगह abhishek-jainm की जगह अपना GitHub यूज़रनेम लिखें -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="अभिषेक जैन – जैन वैवाहिक परिचय">
+<meta property="og:title" content="अभिषेक जैन – परिचय">
 <meta property="og:description" content="सीनियर सॉफ्टवेयर इंजीनियर (IT), बैंगलोर · दिगम्बर जैन, गोयल गोत्र · जबलपुर">
 <meta property="og:image" content="https://abhishek-jainm.github.io/abhishek-jain/images/share.jpg">
 <meta property="og:url" content="https://abhishek-jainm.github.io/abhishek-jain/">
@@ -83,6 +83,7 @@
   }
   .divider { display: flex; align-items: center; justify-content: center; gap: 6px; margin: 0 auto 18px; }
   .divider span { height: 1.5px; width: min(150px, 30vw); background: var(--gold); }
+  .divider.foot img { width: 26px; height: auto; margin: 0 8px; }
   .divider i { width: 9px; height: 9px; background: var(--gold); transform: rotate(45deg); }
 
   .photo-frame {
@@ -122,6 +123,20 @@
   .btn svg { width: 20px; height: 20px; flex: none; }
   .btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 
+  .icon-link {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    color: var(--maroon); border: 1.5px solid var(--gold); background: #fff;
+  }
+  .icon-link svg { width: 22px; height: 22px; }
+  .icon-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+  .social { gap: 14px; margin-top: 14px; }
+  .biodata { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+  .biodata .pdf { flex: none; width: 46px; height: 56px; border: 2px solid var(--maroon); border-radius: 4px; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 6px; font: 700 12px 'Noto Sans Devanagari', sans-serif; color: var(--maroon); background: #fff; }
+  .biodata .txt { flex: 1 1 160px; }
+  .biodata .txt b { display: block; }
+  .biodata .txt small { color: var(--muted); font-size: 14px; }
+
   /* ---------- खंड ---------- */
   section { margin-top: 34px; }
   .tab { display: flex; align-items: center; margin-bottom: 14px; }
@@ -141,7 +156,14 @@
     border-radius: 6px;
     padding: 16px 18px;
   }
-  .about p { margin: 0 0 10px; }
+  .video-wrap { padding: 6px; background: #fff; border: 2px solid var(--gold); border-radius: 4px; }
+  .video-wrap iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; background: #000; }
+  .yt-link { text-align: right; margin: 6px 2px 0; font-size: 14px; }
+  .about .more { font-weight: 600; color: var(--maroon-dark); }
+  .jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .jump .btn { flex: 1 1 0; justify-content: center; min-width: 96px; padding: 10px 12px; }
+  section h2[id] { scroll-margin-top: 16px; }
+  .about p { margin: 0 0 4px; }
   .about p:last-child { margin: 0; }
 
   dl.details {
@@ -159,6 +181,9 @@
 
   .two { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); }
 
+  .kundli { text-align: center; }
+  .kundli svg { width: min(300px, 100%); height: auto; display: block; margin: 0 auto; }
+  .kundli-note { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
   .hobbies { display: grid; gap: 12px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hobby {
     text-align: center;
@@ -168,7 +193,7 @@
     padding: 16px 8px 12px;
     font-weight: 600;
   }
-  .hobby svg { width: 40px; height: 40px; margin: 0 auto 6px; display: block; }
+  .hobby svg { width: 48px; height: 48px; margin: 0 auto 6px; display: block; }
 
   .quote {
     font-size: 17px;
@@ -232,7 +257,7 @@
   <header class="hero">
     <img class="hand" src="images/ahimsa-hand.png" alt="अहिंसा हस्त चिह्न" width="34" height="63">
     <div class="mantra">॥ श्री आदिनाथाय नमः ॥</div>
-    <p class="title">जैन वैवाहिक परिचय</p>
+    <p class="title">परिचय</p>
     <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 
     <div class="photo-frame">
@@ -244,17 +269,11 @@
     <p class="sub">B.Tech · दिगम्बर जैन · गोयल गोत्र · जबलपुर (म.प्र.)</p>
 
     <div class="social">
-      <a class="btn solid" href="https://www.instagram.com/abhishek_jainm/" target="_blank" rel="noopener">
+      <a class="icon-link" href="https://www.instagram.com/abhishek_jainm/" target="_blank" rel="noopener" aria-label="Instagram">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
-        Instagram
       </a>
-      <a class="btn solid" href="https://www.linkedin.com/in/abhishekjbharat/" target="_blank" rel="noopener">
+      <a class="icon-link" href="https://www.linkedin.com/in/abhishekjbharat/" target="_blank" rel="noopener" aria-label="LinkedIn">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
-        LinkedIn
-      </a>
-      <a class="btn" href="#contact">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-        परिवार से संपर्क
       </a>
     </div>
   </header>
@@ -262,9 +281,32 @@
   <section aria-labelledby="about-h">
     <div class="tab"><h2 id="about-h">मेरे बारे में</h2></div>
     <div class="card about">
-      <p>जय जिनेन्द्र। मैं अभिषेक जैन, जबलपुर से हूँ। मैंने B.Tech किया है और अभी बैंगलोर में सीनियर सॉफ्टवेयर इंजीनियर (IT) के रूप में काम कर रहा हूँ।</p>
-      <p>मैं स्वभाव से शांत और खुशमिज़ाज हूँ, और परिवार को बहुत महत्व देता हूँ। मुझे अपने काम से लगाव है, लेकिन परिवार और अपनों के लिए समय निकालना भी उतना ही ज़रूरी मानता हूँ।</p>
+      <p>मैं स्वभाव से शांत और खुशमिज़ाज हूँ, और हर बात सोच-समझकर करना पसंद करता हूँ।</p>
+      <p>परिवार और अपनों का साथ मेरे लिए सबसे ज़रूरी है।</p>
+      <p class="more">और जानने के लिए देखें:</p>
+      <nav class="jump" aria-label="सीधे देखें">
+        <a class="btn solid" href="#video-h">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+          वीडियो
+        </a>
+        <a class="btn" href="#kundli-h">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18"/><path d="M3 3l18 18M21 3L3 21M12 3l9 9-9 9-9-9z"/></svg>
+          कुण्डली
+        </a>
+        <a class="btn" href="#gallery-h">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M21 16l-5-5-8 8"/></svg>
+          फ़ोटो
+        </a>
+      </nav>
     </div>
+  </section>
+
+  <section aria-labelledby="video-h">
+    <div class="tab"><h2 id="video-h">वीडियो परिचय</h2></div>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube.com/embed/rek3LJp92W4?rel=0&amp;modestbranding=1&amp;playsinline=1" title="अभिषेक जैन – वीडियो परिचय" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <p class="yt-link"><a href="https://youtu.be/rek3LJp92W4" target="_blank" rel="noopener">YouTube पर देखें</a></p>
   </section>
 
   <section aria-labelledby="personal-h">
@@ -316,27 +358,70 @@
     </div>
   </section>
 
+  <section aria-labelledby="kundli-h">
+    <div class="tab"><h2 id="kundli-h">जन्म कुण्डली</h2></div>
+    <div class="card kundli">
+      <svg role="img" aria-label="लग्न कुण्डली: मकर लग्न, कर्क राशि" viewBox="-3 -3 206 206">
+        <rect x="0" y="0" width="200" height="200" fill="#FFFDF6" stroke="#8B1E1E" stroke-width="2"/>
+        <path d="M0 0 L200 200 M200 0 L0 200 M100 0 L200 100 L100 200 L0 100 Z" fill="none" stroke="#8B1E1E" stroke-width="1.6"/>
+        <g fill="#9A6A1E" font-size="12" font-weight="600" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif">
+          <text x="100" y="70">10</text><text x="50" y="26">11</text><text x="20" y="55">12</text>
+          <text x="70" y="104">1</text><text x="22" y="140">2</text><text x="50" y="181">3</text>
+          <text x="100" y="138">4</text><text x="150" y="190">5</text><text x="180" y="140">6</text>
+          <text x="130" y="104">7</text><text x="180" y="45">8</text><text x="128" y="22">9</text>
+        </g>
+        <g fill="#8B1E1E" font-size="12.5" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif">
+          <text x="100" y="44">लग्न</text><text x="20" y="157">गु. श.</text><text x="50" y="196">रा.</text>
+          <text x="100" y="160">चं.</text><text x="181" y="157">मं.</text><text x="152" y="104">बु.</text>
+          <text x="181" y="61">सू.</text><text x="154" y="22">के. शु.</text>
+        </g>
+      </svg>
+      <p class="kundli-note">लग्न कुण्डली · मकर लग्न · कर्क राशि · पुष्य नक्षत्र (द्वितीय चरण) · मांगलिक नहीं</p>
+    </div>
+  </section>
+
   <section aria-labelledby="hobby-h">
     <div class="tab"><h2 id="hobby-h">मेरे शौक</h2></div>
     <div class="hobbies">
       <div class="hobby">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#8B1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="18" cy="16" rx="10" ry="12" transform="rotate(-35 18 16)"/><path d="M12 9l12 14M9 15l12 10M15 6l11 11M25 25l14 14"/><path d="M38 8l-4 8 6 2z" fill="#C9A04A" stroke="#9A6A1E"/></svg>
+        <svg viewBox="0 0 48 48" fill="none" stroke="#8B1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <defs><clipPath id="racket-head"><ellipse cx="18" cy="18" rx="9" ry="12" transform="rotate(-45 18 18)"/></clipPath></defs>
+          <g clip-path="url(#racket-head)" stroke="#C9A04A" stroke-width="1.2">
+            <path d="M2 10 L34 42 M2 16 L30 44 M2 22 L26 46 M8 4 L40 36 M14 2 L44 32 M20 2 L46 28"/>
+            <path d="M2 26 L26 2 M6 30 L30 6 M10 34 L34 10 M2 20 L20 2 M14 36 L36 14"/>
+          </g>
+          <ellipse cx="18" cy="18" rx="9" ry="12" transform="rotate(-45 18 18)"/>
+          <path d="M25.5 25.5 L29 29"/>
+          <path d="M29 29 L41 41" stroke-width="4.5"/>
+          <g transform="translate(37 11) rotate(40)">
+            <path d="M-3 4 L-7 -9 Q0 -12 7 -9 L3 4 Z" fill="#FFF8E7" stroke="#9A6A1E" stroke-width="1.8"/>
+            <path d="M0 4 L0 -10 M-3.5 -2.5 L3.5 -2.5" stroke="#9A6A1E" stroke-width="1.2"/>
+            <path d="M-3.5 4 A3.5 3.5 0 0 0 3.5 4 Z" fill="#8B1E1E" stroke="#8B1E1E" stroke-width="1.5"/>
+          </g>
+        </svg>
         बैडमिंटन
       </div>
       <div class="hobby">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#8B1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 40h20M16 40l2-8h12l2 8M18 32c0-6 2-9 2-12-3-1-6-3-5-7 1-5 6-7 10-6 6 1 9 7 9 13 0 5-2 8-4 12"/><circle cx="24" cy="12" r="1.2" fill="#8B1E1E"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M15 37 C15 31 18 28 21 25 C17 26 13.5 25 11.5 22.5 C10.3 21 10.8 18.8 12.5 17.6 L20 11.5 C21 9.5 22.5 7.8 24.5 6.5 L25.5 9.8 C32.5 12 36.5 19 35.5 27.5 C35 32 33 35 33 37 Z" fill="#8B1E1E"/>
+          <path d="M24.5 9.8 C27 11 29 13 30 16" fill="none" stroke="#C9A04A" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="20.5" cy="16.5" r="1.6" fill="#FFF8E7"/>
+          <rect x="12" y="37" width="24" height="3.5" rx="1" fill="#8B1E1E"/>
+          <rect x="10" y="41" width="28" height="3.5" rx="1.2" fill="#C9A04A"/>
+        </svg>
         शतरंज
       </div>
       <div class="hobby">
-        <svg viewBox="0 0 48 48" fill="none" stroke="#8B1E1E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="32" cy="14" r="4"/><path d="M8 26l10-6 8 6-6 4"/><path d="M4 36c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 8-3" stroke="#C9A04A"/><path d="M4 43c4 0 4-3 8-3s4 3 8 3 4-3 8-3 4 3 8 3 4-3 8-3" stroke="#C9A04A"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="36.5" cy="19" r="4" fill="#8B1E1E"/>
+          <path d="M6 27.5 L19 24 L27 27.5" fill="none" stroke="#8B1E1E" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M19 24 C21 16 27 11.5 33 12.5" fill="none" stroke="#8B1E1E" stroke-width="3.5" stroke-linecap="round"/>
+          <path d="M4 34 C7 31.5 10 31.5 13 34 C16 36.5 19 36.5 22 34 C25 31.5 28 31.5 31 34 C34 36.5 37 36.5 40 34 C42 32.5 43 32 44 32" fill="none" stroke="#2E86C1" stroke-width="2.6" stroke-linecap="round"/>
+          <path d="M4 41 C7 38.5 10 38.5 13 41 C16 43.5 19 43.5 22 41 C25 38.5 28 38.5 31 41 C34 43.5 37 43.5 40 41 C42 39.5 43 39 44 39" fill="none" stroke="#2E86C1" stroke-width="2.6" stroke-linecap="round" opacity=".6"/>
+        </svg>
         तैराकी
       </div>
     </div>
-  </section>
-
-  <section aria-labelledby="partner-h">
-    <div class="tab"><h2 id="partner-h">जीवनसाथी से अपेक्षा</h2></div>
-    <p class="quote">मेरे लिए जीवनसाथी का मतलब है एक-दूसरे का सम्मान, विश्वास और हर कदम पर साथ। मैं ऐसी जीवनसंगिनी चाहता हूँ जो जैन संस्कारों में विश्वास रखती हो, और जिसके साथ मैं जीवन की हर खुशी बाँट सकूँ।</p>
   </section>
 
   <section aria-labelledby="gallery-h">
@@ -371,10 +456,21 @@
     </div>
   </section>
 
+  <section aria-labelledby="biodata-h">
+    <div class="tab"><h2 id="biodata-h">बायोडाटा</h2></div>
+    <div class="card biodata">
+      <div class="pdf" aria-hidden="true">PDF</div>
+      <div class="txt"><b>पूरा बायोडाटा</b><small>एक पेज · फ़ोटो, कुण्डली और संपर्क सहित</small></div>
+      <a class="btn" href="Download/abhishek-jain.pdf" download="Abhishek-Jain-Biodata.pdf">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>
+        डाउनलोड करें
+      </a>
+    </div>
+  </section>
+
   <footer>
-    <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
+    <div class="divider foot" aria-hidden="true"><span></span><img src="images/ahimsa-hand.png" alt="" width="26" height="48"><span></span></div>
     <div class="jj">॥ जय जिनेन्द्र ॥</div>
-    <div class="credit">अहिंसा चिह्न: Vecteezy</div>
   </footer>
 </main>
 
@@ -415,5 +511,7 @@
     });
   })();
 </script>
+<!-- विज़िटर गिनती (GoatCounter) -->
+<script data-goatcounter="https://abhishekjainm.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
